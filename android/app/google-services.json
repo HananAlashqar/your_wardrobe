@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "126966111367",
+    "project_id": "wardrop-app",
+    "storage_bucket": "wardrop-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:126966111367:android:6856c775c0816fbb0d6c22",
+        "android_client_info": {
+          "package_name": "com.example.your_wardrobe"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBMeXZiB7DoZ0HgP8_EX0bAEVFZ29_xpoQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
