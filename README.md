@@ -1,16 +1,18 @@
 # your_wardrobe
 
-A new Flutter project.
+Your Wardrobe – Shop & Style for Girls 💖👗
+Your Wardrobe is the ultimate fashion app made just for girls! Browse trendy outfits, mix and match different items, and choose the perfect look to buy. Whether it’s casual, chic, or party style – you can explore endless combinations and shop what you love.
 
-## Getting Started
+✨ Features:
 
-This project is a starting point for a Flutter application.
+Explore a wide collection of stylish clothes & accessories
 
-A few resources to get you started if this is your first Flutter project:
+Mix & match tops, bottoms, shoes, and bags
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+Save your favorite outfit combinations
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Easy shopping – pick and buy the full look
+
+Designed with a simple, girly, and fun interface
+
+Discover your style and shop outfits that make you shine ✨👠
